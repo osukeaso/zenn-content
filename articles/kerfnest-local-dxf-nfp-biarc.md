@@ -3,7 +3,7 @@ title: "DXF二重線除去・穴内NFP板取り・G1双円弧復元を単一HTML
 emoji: "⚙️"
 type: "tech"
 topics: ["rust", "webassembly", "cad", "cnc", "geometry"]
-published: true
+published: false
 ---
 
 レーザー加工や CNC ルータの現場で DXF 図面を扱うとき、加工前処理で詰まる箇所は毎回同じである。

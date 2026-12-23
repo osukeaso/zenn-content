@@ -3,7 +3,7 @@ title: "MCPサーバー48,835関数を非実行で検証する支配木ガード
 emoji: "🛡️"
 type: "tech"
 topics: ["typescript", "mcp", "security", "staticanalysis", "ai"]
-published: true
+published: false
 ---
 
 AI コーディングエージェントにリポジトリを触らせたり、外部の MCP サーバーを導入するとき、通常のリンターや単体テストを素通りする事故が 2 種類ある。
