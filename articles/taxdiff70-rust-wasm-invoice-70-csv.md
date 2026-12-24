@@ -1,6 +1,6 @@
 ---
 title: "会計CSVの「70％」を3社間で保つ。RustとWebAssemblyで仕訳を往復させた"
-emoji: "🧾"
+emoji: "📄"
 type: "tech"
 topics: ["rust", "webassembly", "csv", "encoding"]
 published: true
